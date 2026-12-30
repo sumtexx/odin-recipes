@@ -83,3 +83,24 @@ li {
 .card p {
   margin: 0;
 }
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 16px;
+  background-color: var(--card);
+}
+
+.logo {
+  font-weight: 700;
+  color: var(--heading);
+}
+
+.nav-links {
+  display: flex;
+  gap: 16px;
+}
