@@ -1,19 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Odin Recipes</title>
-    <link rel="stylesheet" href="recipes/styles.css">
-</head>
-<body>
-    <nav>
-  <span class="logo">Odin Recipes</span>
-  <div class="nav-links">
-    <a href="recipes/lasagne.html">Lasagna</a>
-    <a href="recipes/noodles.html">Noodles</a>
-    <a href="recipes/beef-teriyaki.html">Teriyaki</a>
-  </div>
-</nav>
-</body>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Recipes</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <strong>My Recipes</strong>
+      <a href="#info">What's inside</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Simple dinners, made at home</h1>
+        <p>Three easy recipes for busy weeknights.</p>
+        <a class="button" href="#info">See the recipes</a>
+      </section>
+
+      <section class="info" id="info">
+        <div class="card"><h2>Lasagna</h2><p>Rich layers for the weekend.</p></div>
+        <div class="card"><h2>Noodles</h2><p>Fast and full of vegetables.</p></div>
+        <div class="card"><h2>Teriyaki</h2><p>Sweet and salty beef.</p></div>
+      </section>
+
+      <blockquote>Good food doesn't have to be complicated.</blockquote>
+    </main>
+
+    <footer>Made while learning web development.</footer>
+  </body>
 </html>
