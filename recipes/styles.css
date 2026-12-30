@@ -1,66 +1,159 @@
-body {
-  margin: 0;
-  font-family: -apple-system, "Segoe UI", Ubuntu, sans-serif;
-  line-height: 1.5;
-  background-color: #f5f5f7;
-  color: #1d1d1f;
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Young+Serif&display=swap");
+
+/* Enamel kitchenware: white dishes with a cobalt rim */
+:root {
+  --page: #f6f8f7;
+  --card: #ffffff;
+  --text: #16213a;
+  --rim: #1f3f99;
+  --heading: #1f3f99;
+  --tomato: #b3261e;
+  --line: #c9d2e6;
 }
 
-header {
-  display: flex;
-  justify-content: space-between;
-  padding: 16px 24px;
-  background-color: #ffffff;
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0f1526;
+    --card: #18203a;
+    --text: #eef1f8;
+    --rim: #6f8fe8;
+    --heading: #a9bdf5;
+    --tomato: #ff9c8f;
+    --line: #34406a;
+  }
+}
+
+body {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 24px 20px 64px;
+  border-top: 10px solid var(--rim);
+  font: 1.0625rem/1.6 "Figtree", Ubuntu, sans-serif;
+  background-color: var(--page);
+  color: var(--text);
+}
+
+h1,
+h2,
+.logo {
+  font-family: "Young Serif", Georgia, serif;
+  font-weight: 400;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 8vw, 3.25rem);
+  line-height: 1.1;
+  color: var(--heading);
+  margin: 32px 0 24px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: var(--heading);
+  margin: 48px 0 12px;
 }
 
 a {
-  color: #0066cc;
+  color: var(--heading);
+  text-underline-offset: 4px;
 }
 
-.hero {
+a:hover {
+  color: var(--tomato);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--tomato);
+  outline-offset: 3px;
+}
+
+/* The dish: the one bold element */
+img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 12px solid var(--card);
+  border-radius: 40px;
+  outline: 6px solid var(--rim);
+  outline-offset: -2px;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+  columns: 2 14rem;
+  column-gap: 32px;
+}
+
+ul li {
+  break-inside: avoid;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+ol {
+  list-style: none;
+  counter-reset: step;
+}
+
+ol li {
+  counter-increment: step;
+  position: relative;
+  padding: 0 0 20px 3.25rem;
+}
+
+ol li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: -4px;
+  font: 1.75rem "Young Serif", Georgia, serif;
+  color: var(--tomato);
+}
+
+nav {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  padding: 64px 24px;
-}
-
-.button {
-  padding: 12px 24px;
-  border-radius: 999px;
-  background-color: #0066cc;
-  color: #ffffff;
-  text-decoration: none;
-}
-
-.info {
-  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 16px;
-  padding: 24px;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--rim);
+}
+
+.logo {
+  font-size: 1.5rem;
+  color: var(--heading);
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  font-weight: 600;
 }
 
 .card {
-  width: 250px;
   box-sizing: border-box;
-  padding: 16px;
-  border-radius: 16px;
-  background-color: #ffffff;
+  width: 250px;
+  margin: 16px auto;
+  padding: 16px 20px;
+  background-color: var(--card);
+  border: 3px solid var(--rim);
+  border-radius: 24px;
 }
 
 .card h2 {
-  color: #a63a12;
+  margin: 0 0 8px;
 }
 
-blockquote {
+.card p {
   margin: 0;
-  padding: 48px 24px;
-  text-align: center;
-  font-size: 1.375rem;
-}
-
-footer {
-  padding: 24px;
-  text-align: center;
 }
