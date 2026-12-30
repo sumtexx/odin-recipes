@@ -64,3 +64,22 @@ li {
 .ingredients {
   line-height: 1.4;
 }
+
+.card {
+  width: 250px;
+  box-sizing: border-box;
+  padding: 16px;
+  margin: 16px auto;
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 16px;
+  background-color: var(--card);
+  color: var(--text);
+}
+
+.card h2 {
+  margin: 0 0 8px;
+}
+
+.card p {
+  margin: 0;
+}
